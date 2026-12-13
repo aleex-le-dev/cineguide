@@ -1,3 +1,5 @@
+![Bannière de 🎥 CineGuide - La Révolution du Streaming](docs/banniere.png)
+
 # 🎥 CineGuide - La Révolution du Streaming
 
 CineGuide redéfinit l'expérience du streaming en unifiant toutes vos plateformes préférées en une seule application exceptionnelle.
